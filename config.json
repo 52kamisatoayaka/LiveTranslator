@@ -1,0 +1,24 @@
+{
+  "source": "loopback",
+  "target_lang": "zh",
+  "preview": true,
+  "show_source": true,
+  "font_size": 16,
+  "keep_lines": 2,
+  "opacity": 0.9,
+  "width_ratio": 0.66,
+  "pos": [
+    169,
+    191
+  ],
+  "device": "",
+  "asr_engine": "local",
+  "asr_url": "",
+  "asr_key": "",
+  "asr_model": "",
+  "asr_lang": "auto",
+  "engine": "free",
+  "api_url": "https://api.deepseek.com/v1/chat/completions",
+  "api_key": "",
+  "api_model": "deepseek-chat"
+}
